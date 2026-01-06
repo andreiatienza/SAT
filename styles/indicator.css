@@ -1,0 +1,560 @@
+@font-face {
+  font-family: Inter;
+  src: url(../assets/fonts/Inter.ttf);
+}
+
+table {
+  font-family: Inter, Arial, Sans-Serif;
+}
+
+.research-form {
+  font-family: Inter, Arial, sans-serif;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+}
+
+form .ppa-form,
+form .research-form {
+  max-width: 1000px;
+}
+
+button {
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+.research-form h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-group {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column; /* Stack children vertically */
+  align-items: start; /* Align elements to the left */
+  gap: 8px; /* Add spacing between children */
+}
+
+.remove-btn,
+.add-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.remove-btn {
+  background-color: #ff4d4d;
+}
+
+.remove-btn:hover,
+.add-btn:hover {
+  opacity: 0.8;
+}
+
+.remove-btn i,
+.add-btn i {
+  font-size: 16px;
+}
+
+.research-container,
+.ppa-container,
+.facility-container,
+.process-container,
+.water-container,
+.approved-vehicle-container,
+.fuel-consumption-container,
+.assistance-container,
+.program-container,
+.support-container,
+.access-container,
+.project-container,
+.technology-container,
+.collab-container,
+.policy-container,
+.course-container,
+.partnership-container,
+.participation-container {
+  margin-top: 20px;
+}
+
+.research-entry,
+.program-entry,
+.student-assistant-entry,
+.year-level-entry,
+.ppa-entry,
+.facility-entry,
+.process-entry,
+.water-entry,
+.approved-entry,
+.fuel-consumption-entry,
+.assistance-entry,
+.support-entry,
+.access-entry,
+.project-entry,
+.technology-entry,
+.collab-entry,
+.policy-entry,
+.course-entry,
+.partnership-entry,
+.participate-entry {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.input-group input {
+  width: calc(100% - 10px);
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.input-group input:focus {
+  border-color: #4caf50;
+}
+
+/* input[type="number"] {
+        max-width: 100px;
+    } */
+
+.input-group-multi {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-group-multi div {
+  display: flex;
+  align-items: center;
+}
+
+.input-group-multi label {
+  font-size: 14px;
+  color: #555;
+  min-width: 250px;
+  margin-right: 17px;
+}
+
+.input-group-multi input[type="number"] {
+  max-width: 100px;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.input-group-multi .side-by-side {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.input-group-multi .side-by-side label {
+  min-width: 250px;
+  margin-right: 17px;
+}
+
+.submit-btn {
+  font-family: Inter, Arial, sans-serif;
+  background-color: #28a745; /* Green background */
+  color: white; /* White text */
+  padding: 10px 20px; /* Padding for the button */
+  border: none; /* Remove default border */
+  border-radius: 5px; /* Rounded corners */
+  font-size: 16px; /* Text size */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.submit-btn:hover {
+  background-color: #218838; /* Darker green on hover */
+}
+.input-group input[type="file"] {
+  font-family: Poppins, Arial, sans-serif;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  box-sizing: border-box;
+  flex-grow: 1;
+}
+
+form fieldset {
+  border: 2px solid #ccc;
+  /* Border color */
+  border-radius: 5px;
+  /* Rounded corners */
+  padding: 20px;
+  /* Space inside the fieldset */
+  margin: 20px 0;
+  /* Space outside the fieldset */
+  background-color: #f9f9f9;
+  /* Background color */
+}
+
+form fieldset legend {
+  font-size: 1.5em;
+  /* Font size for the legend */
+  font-weight: bold;
+  /* Bold text for the legend */
+  padding: 0 10px;
+  /* Padding around the legend */
+}
+
+.btn-primary {
+  border-radius: 50px !important;
+}
+
+.input-group input[type="file"]::file-selector-button {
+  font-family: Inter, Arial, sans-serif;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.input-group input[type="file"]:hover::file-selector-button {
+  background-color: #eee;
+  border-color: #ccc;
+}
+
+.input-group input[type="file"]:focus::file-selector-button {
+  box-shadow: 0 0 0 2px #666;
+}
+
+.input-group select {
+  font-family: Inter, Arial, sans-serif;
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+/*.research-form span {*/
+/*  font-size: 12px;*/
+/* color: #555; */
+/*  margin-left: 160px;*/
+/*  padding: 8px;*/
+/*  background-color: #f0f8ff;*/
+/*  border: 1px solid #ccc;*/
+/*  border-radius: 5px;*/
+/*  font-style: italic;*/
+/*}*/
+
+.request-list .add-new-program {
+  font-family: Poppins, Arial, sans-serif;
+  background-color: #2458c9; /* Green background */
+  color: white; /* White text */
+  padding: 5px 20px; /* Padding for the button */
+  border: none; /* Remove default border */
+  border-radius: 5px; /* Rounded corners */
+  font-size: 16px; /* Text size */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.add-new-program:hover {
+  background-color: #1a4d8e; /* Darker green on hover */
+}
+
+.remove-icon {
+  cursor: pointer;
+  color: red;
+  display: inline-block;
+}
+
+.file-input-container {
+  display: flex;
+  align-items: center;
+  /* Align items vertically */
+}
+
+.file-input-container input[type="file"] {
+  flex-grow: 1;
+  /* Allow the input to take available space */
+  margin-right: 10px;
+  /* Space between input and icon */
+}
+
+.input-group textarea {
+  width: calc(100% - 10px);
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  box-sizing: border-box;
+  resize: vertical; /* Allow vertical resizing */
+}
+
+.input-group textarea:focus {
+  border-color: #4caf50;
+}
+
+.submit-btn-container {
+  display: flex;
+  justify-content: flex-end; /* Align the button to the right */
+}
+
+.radio-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.radio-group input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.radio-group .radio-label {
+  display: inline-block;
+  background-color: #f8f9fa;
+  color: #495057;
+  border: 2px solid #ced4da;
+  padding: 0.75rem 2rem;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  min-width: 80px;
+  transition: all 0.3s ease;
+  /* Override existing styles */
+  position: static;
+  padding-left: 0;
+}
+
+/* Remove the before/after pseudo-elements for radio-labels within radio-group */
+.radio-group .radio-label::before,
+.radio-group .radio-label::after {
+  display: none;
+}
+
+.radio-group .radio-label:hover {
+  border-color: var(--sdg17-color, #19486a);
+  background-color: var(--sdg17-light, #e5edf3);
+}
+
+.radio-group input[type="radio"]:checked + .radio-label {
+  background-color: var(--sdg17-color, #19486a);
+  color: white;
+  border-color: var(--sdg17-color, #19486a);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.radio-group input[type="radio"]:not(:checked) + .radio-label {
+  opacity: 0.7;
+}
+
+/* Custom checkbox */
+.checkbox-label {
+  position: relative;
+  padding-left: 30px;
+  font-size: 16px;
+  color: #555;
+  font-family: Inter, Arial, sans-serif;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Hide default checkboxes */
+input[type="checkbox"] {
+  display: none;
+}
+
+/* Custom checkbox */
+.checkbox-label::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  border: 2px solid #28a745;
+  border-radius: 5px;
+  background-color: #fff;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+/* Inner checkmark for checked checkbox */
+input[type="checkbox"]:checked + .checkbox-label::after {
+  content: "\2713";
+  position: absolute;
+  left: 3px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #28a745;
+  text-align: center;
+  width: 10px;
+}
+
+/* Hover effect */
+.checkbox-label:hover::before {
+  border-color: #218838;
+}
+
+.input-group input[type="checkbox"]:disabled + label {
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+  cursor: not-allowed;
+}
+
+.input-group input[type="checkbox"] + label {
+  transition: opacity 0.3s ease;
+}
+
+.input-group input:disabled,
+.input-group textarea:disabled,
+.input-group select:disabled {
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+  cursor: not-allowed;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select {
+  transition: opacity 0.3s ease;
+}
+
+.swal2-popup {
+  font-family: "Poppins", sans-serif;
+}
+
+.swal2-confirm {
+  background-color: #7066e0;
+}
+
+.swal2-cancel {
+  background-color: #6e7881;
+}
+
+.card-body .card-text {
+  line-height: 20px;
+}
+
+.swal2-popup {
+  font-family: Inter, sans-serif !important;
+}
+
+.swal-title {
+  font-family: Inter, sans-serif;
+}
+
+.swal-button {
+  font-family: Inter, sans-serif;
+}
+
+.fa-paper-plane {
+  margin: 2px;
+}
+
+.fa-paper-plane:hover {
+  transform: scale(1.2);
+  transition: 0.3s ease-in-out;
+}
+
+/*#elidgeTable, #fuelTable {*/
+/*  display: block;*/
+/*  overflow-x: auto;*/
+/*  white-space: nowrap;*/
+/*  width: 100%;*/
+/*}*/
+
+/* Add spacing between table columns */
+/*#elidgeTable, #fuelTable {*/
+/*  border-collapse: separate;*/
+/*  border-spacing: 0;*/
+/*}*/
+
+/*#elidgeTable th,*/
+/*#elidgeTable td,*/
+/*#fuelTable th,*/
+/*#fuelTable th{*/
+/*padding: 8px 12px; */
+/* Increased horizontal padding 
+  border-right: 8px solid transparent; /* This creates the gap between columns 
+/*}*/
+
+.selection-reminder {
+  font-style: italic;
+  font-size: 13px;
+  color: #666;
+  font-weight: normal;
+  /*margin-left: 5px;*/
+}
+
+.back-button {
+  font-family: Inter, Arial, Sans-Serif;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.3s ease;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.back-button:hover {
+  background-color: #45a049;
+}
+.research-form {
+  position: relative;
+  padding-top: 30px;
+}
+
+@media (max-width: 600px) {
+  .back-button {
+    top: 10px;
+    left: 10px;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .research-form {
+    padding-top: 50px;
+  }
+}

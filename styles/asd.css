@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #343434;
+
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 20px;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.not_senior, .not_vocational, .not_college, .not_graduate, .not_post-grad{
+    margin-left: 157px;
+}
+
+.form {
+    padding:20px;
+    border: 2px solid;
+    border-color: #e2e0e0;
+    border-radius: 5px;
+}
+
+.ojt, .elem {
+    border: 2px solid;
+    border-color: #e2e0e0;
+}
+
+.junior, .senior, .post-grad {
+    border: 2px solid;
+    border-color: #e2e0e0;
+}
+
+.vocational, .college, .graduate{
+    border: 2px solid;
+    border-color: #e2e0e0;
+}
+
+.btn{
+    justify-content: center;
+    display: inline-block;
+    outline: none;
+        cursor: pointer;
+        padding: 0 16px;
+        background-color: #fff;
+        border-radius: 0.25rem;
+        color: #0070d2;
+        font-size: 13px;
+        line-height: 30px;
+        font-weight: 400;
+        text-align: center;
+}
+
+h3 {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+p{
+    font-size: x-small;
+    text-align: center;
+}
+
+
+.form-group {
+    display: flex;
+    align-items: center; /* Aligns label and input vertically */
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    width: 25%; /* Adjust width as needed */
+    margin-bottom: 0; /* Removes bottom margin to align with input */
+    font-weight: 500;
+    color: #555555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea,
+.form-group select {
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #cccccc;
+    font-size: 14px;
+    width: 70%; /* Adjust width to match label */
+    margin-left: 5%; /* Adds space between label and input */
+}
+
+input[type="submit"] {
+    background-color: #04AA6D;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    float: right;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+.compensation-note {
+    font-size: 12px;
+    color: #888;
+}
+
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus, input[type="number"]:focus {
+    border-color: #aaa;
+    outline: none;
+}
+
+input[type="text"], input[type="number"] {
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+}
+
+.next-button {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.next-button button {
+    background-color: #992c2c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.next-button button:hover {
+    background-color: #b33232;
+}
+
+.prev-button {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 20px;
+}
+
+.prev-button button {
+    background-color: #992c2c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.prev-button button:hover {
+    background-color: #b33232;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+

@@ -1,0 +1,111 @@
+Options -Indexes
+
+# Enable URL rewriting engine
+RewriteEngine On
+RewriteBase /
+
+# For ghgemission.sat-batstateulipa.org pointing to /ghgemission/
+# RewriteCond %{HTTP_HOST} ^ghgemission\.sat-batstateulipa\.org$ [NC]
+# RewriteRule ^(.*)$ /ghgemission/$1 [L]
+
+# Allow direct access to favicon
+# RewriteRule ^favicon\.ico$ - [L]
+
+# Allow direct access to delete_indicator.php
+RewriteRule ^process/delete-indicator/?$ process/delete/delete_indicators.php [L]
+
+# Fix Student Consent Form Issue
+RewriteRule ^student/consent/?$ pages/student/sis/stud_consent.php [L]
+RewriteRule ^process/sis/consent/?$ process/sis/stud_consent_data.php [L]
+RewriteRule ^student/sis$ pages/student/sis/sis.php [L]
+
+# Employee Routes
+RewriteRule ^employee/consent/?$ pages/employee/eis/emp_consent.php [L]
+RewriteRule ^employee/eis-process/?$ process/eis/emp_consent_data.php [L]
+RewriteRule ^employee/eis$ pages/employee/eis/eis.php [L]
+
+# Redirect incorrect form submissions (Prevents page reload issue)
+RewriteCond %{REQUEST_METHOD} POST
+RewriteRule ^student/consent$ /process/sis/consent [L]
+
+# Rewrite student/sis to its actual destination (if necessary)
+RewriteRule ^student/sis/?$ pages/student/sis/sis.php [L]  
+# Adjust if `sis.php` exists
+
+# Rewrite Admin Subindicators URLs to Hide .php Extension
+RewriteRule ^admin/dashboard/(sdg[0-9]+_subindicators)/?$ pages/admin/$1.php [L]
+
+# Allow direct access to get_indicators.php
+RewriteRule ^admin/files/get_indicators\.php$ pages/admin/get_indicators.php [L]
+
+RewriteRule ^backend/sdg_update_report_backend/?$ pages/admin/sdg_reports/sdg_update_report_backend.php [L]
+RewriteRule ^backend/sdg_update_report_JavaScript/?$ pages/admin/sdg_reports/sdg_update_report_JavaScript.js [L]
+
+# Remove .php extension from URLs
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^/]+)/?$ $1.php [L]
+
+# Rewrite Office Dashboard URL
+RewriteRule ^office/dashboard?$ pages/office/office-dashboard.php [L]
+
+# Redirect Admin Pages to Clean URLs
+RewriteRule ^admin/dashboard/?$ pages/admin/admin-dashboard.php [L]
+RewriteRule ^admin/files/?$ pages/admin/admin_files.php [L]
+RewriteRule ^admin/offices/?$ pages/admin/admin-offices.php [L]
+RewriteRule ^admin/assign/?$ pages/admin/admin-assign.php [L]
+RewriteRule ^admin/edit/?$ pages/admin/edit_data/admin_edit.php [L]
+RewriteRule ^admin/edit/student/?$ pages/admin/edit_data/edit_stud_data.php [L]
+RewriteRule ^admin/reports/?$ pages/admin/sdg_reports/report.php [L]
+
+# Logout Redirects
+RewriteRule ^logout/admin/?$ process/logout/logout_admin.php [L]
+RewriteRule ^logout/office/?$ process/logout/logout_office.php [L]
+RewriteRule ^logout/employee/?$ process/logout/logout_employee.php [L]
+RewriteRule ^logout/student/?$ process/logout/logout_stud.php [L]
+
+# Signup Redirects
+RewriteRule ^admin/signup$ pages/admin/admin-signup.php [L]
+RewriteRule ^office/signup$ pages/office/office-signup.php [L]
+RewriteRule ^employee/signup$ pages/employee/emp-signup.php [L]
+RewriteRule ^student/signup$ pages/student/student-signup.php [L]
+
+# Rewrite Office Admin Process
+RewriteRule ^admin/admin-process?$ process/signup/admin-signup-process.php [L]
+
+# Rewrite Office Signup Process
+RewriteRule ^office/signup-process?$ process/signup/office_signup_process.php [L]
+
+# Rewrite Office Login Process
+RewriteRule ^office/login-process/?$ process/login/office-login-process.php [L]
+
+# Rewrite Student Forgot Password
+RewriteRule ^student/forgot-password$ process/forgot-pass/student/forgot-password.php [l]
+RewriteRule ^student/send-pass-reset$ process/forgot-pass/student/send-password-reset.php [l]
+
+# Fix Login URLs to Match Index.html Links
+RewriteRule ^admin/login/?$ pages/admin/admin-login.php [L]
+RewriteRule ^office/login/?$ pages/office/office-login.php [L]
+RewriteRule ^employee/login/?$ pages/employee/emp_login.php [L]
+RewriteRule ^student/login/?$ pages/student/student-login.php [L]
+
+# Unauthorized page
+RewriteRule ^unauthorized/?$ not_authorized.php [L]
+
+# Check updates
+RewriteRule ^check_update/?$ pages/office/check_updates.php
+
+# Redirect Admin Reports to SDG Reports Directory
+RewriteRule ^admin/reports/(sdg[0-9]+_report)$ pages/admin/sdg_reports/$1.php [L]
+
+# File viewer and download rewrite - hides the actual file path
+RewriteRule ^view-file/([0-9]+)/([0-9]+)/?$ pages/admin/viewer.php?id=$1&sdg=$2 [L]
+RewriteRule ^download-file/([0-9]+)/([0-9]+)/?$ pages/admin/download.php?id=$1&sdg=$2 [L]
+
+# Ensure Static Files (CSS, JS, Images) are Not Rewritten
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Custom 404 and 403 Error Pages
+ErrorDocument 404 "<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>404 Not Found</title><style>body{font-family:Arial,sans-serif;text-align:center;padding:50px;}h1{font-size:50px;}p{font-size:20px;}</style></head><body><h1>404 Not Found</h1><p>Sorry, the page you are looking for does not exist.</p></body></html>"
+
+ErrorDocument 403 "<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><title>403 Forbidden</title><style>body{font-family:Arial,sans-serif;text-align:center;padding:50px;}h1{font-size:50px;}p{font-size:20px;}</style></head><body><h1>403 Forbidden</h1><p>Sorry, you do not have permission to access this page.</p></body></html>"

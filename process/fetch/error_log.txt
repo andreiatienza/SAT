@@ -1,0 +1,8 @@
+[30-May-2025 19:35:16 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\fetch\get_sdgs_data.php:120
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\fetch\get_sdgs_data.php on line 120
+[30-May-2025 19:35:30 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\fetch\get_sdgs_data.php:120
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\fetch\get_sdgs_data.php on line 120

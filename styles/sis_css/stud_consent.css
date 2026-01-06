@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Center the form and give it a max width */
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #9a9a9a;
+    padding: 20px;
+}
+
+.consent {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 100%; /* Adjust this percentage to control the width */
+    max-width: 900px; /* Set a max-width to limit the size */
+    overflow-x: auto;
+}
+
+
+h2 {
+    text-align: center;
+}
+
+h6 {
+    color: #7a7a7a;
+    border-bottom: 2px solid #dddddd;
+}
+
+h4 {
+    margin-bottom: 10px;
+}
+
+
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: smaller;
+    text-align: justify;
+}
+
+.second,
+.third {
+    margin-bottom: 20px;
+}
+
+.data,
+.fourth,
+.fifth,
+.sixth,
+.seventh,
+.eight,
+.nine {
+    margin-left: 5%;
+}
+
+/* Center the button */
+.button-container {
+    display: flex;
+    justify-content: right;
+    /* Center the button */
+    margin-top: 20px;
+}
+
+button[type="submit"] {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button[type="submit"]:hover {
+    background-color: #28c54d;
+}
+
+/* Center the consent radio buttons */
+.consent-options {
+    display: flex;
+    justify-content: center;
+    /* Center both options horizontally */
+    gap: 20px;
+    /* Space between the options */
+    margin-top: 15px;
+    /* Align with the left margin of other content */
+}
+
+label {
+    font-size: medium;
+    display: flex;
+    /* Keep label and radio button aligned */
+    align-items: center;
+}

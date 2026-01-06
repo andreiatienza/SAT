@@ -1,0 +1,73 @@
+* {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+}
+
+.modal-content {
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+  background-color: #f8f9fa;
+  border-bottom: none;
+  border-radius: 15px 15px 0 0;
+  padding: 20px;
+}
+
+.modal-body {
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+.office-header {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.modal-footer {
+  background-color: #f8f9fa;
+  border-top: none;
+  border-radius: 0 0 15px 15px;
+  padding: 20px;
+}
+
+.checkbox,
+.sub-checkbox {
+  margin-right: 10px;
+}
+
+.option {
+  margin-bottom: 10px;
+}
+
+.option label {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.sub-option {
+  margin: 10px 0 0 30px;
+}
+
+.sdg-category {
+  margin-bottom: 20px;
+}
+
+/* Modal Close Icon */
+.btn-close {
+  background-color: transparent;
+  border: none;
+  font-size: 1.25rem;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.btn-close:hover {
+  opacity: 1;
+}
+

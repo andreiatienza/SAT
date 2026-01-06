@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../../assets/fonts/Inter.ttf') format('truetype');
+    font-weight: normal;
+    font-display: swap; /* Optional for better loading behavior */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.empcard {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+}
+
+.empcard button {
+    font-family: Inter, Courier New;
+    background-color: #992c2c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.emppopup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.emp-personal-container {
+    background-color: #ffffff;
+    padding: 20px;
+    max-width: 1000px;
+    width: 100%;
+    height: 90vh;
+    overflow-y: auto;
+    box-shadow: -9px 9px 8px rgba(0, 0, 0, 0.1);
+}
+
+.emp-personal-container .close {
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 980px;
+}
+
+.emp-personal-form {
+    padding:20px;
+    border: 2px solid;
+    border-color: #e2e0e0;
+    border-radius: 5px;
+    box-shadow: #333333;
+}
+
+.gsis-na, .sss-na,
+.pagibig-na, .philhealth-na,
+.emp-no_mother, .emp-no-father,
+.no-spouse, .emp-no-child, .only_child{
+    margin-left: 5%;
+}
+
+.emp-ids, .personal-address, .personal-pre-address {
+    border: 2px solid;
+    border-color: #e2e0e0;
+    font-size: small;
+    font-weight: 500;
+}
+.emp-personal-spouse, .emp-personal-children,
+.emp-personal-parent, .emp-personal-contact,
+.emp-personal-siblings {
+    border: 2px solid;
+    border-color: #e2e0e0;
+    font-size: small;
+    font-weight: 500;
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+p{
+    font-size: x-small;
+    text-align: center;
+}
+h4 {
+    text-align: center;
+}
+
+h2 {
+    color: #444444;
+    border-bottom: 2px solid #dddddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.emp-personal-form-group {
+    display: flex;
+    align-items: center; /* Aligns label and input vertically */
+    margin-bottom: 15px;
+    
+}
+.emp-personal-form-group label {
+    width: 25%; /* Adjust width as needed */
+    margin-bottom: 0; /* Removes bottom margin to align with input */
+    font-weight: 500;
+    font-size: small;
+}
+.emp-personal-form-group input[type="text"],
+.emp-personal-form-group input[type="tel"],
+.emp-personal-form-group input[type="date"],
+.emp-personal-form-group select {
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #cccccc;
+    font-size: 14px;
+    width: 70%; /* Adjust width to match label */
+    margin-left: 5%; /* Adds space between label and input */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+input[type="text"], input[type="number"],
+input[type="tel"], input[type="date"] {
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+
+.personal-submit-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    align-items: center;
+    cursor: pointer;
+    margin-left: 91%;
+}
+
+.personal-submit-btn :hover{
+    background-color: #ffffff;
+}
+
+.add-child, .add-sibling {
+    display: flex;
+    justify-content: center; /* Centers the button horizontally */
+    align-items: center;
+}
+
+#add-child-btn, #add-sibling-btn {
+    background-color: #f0f0f0; /* Light background for the button */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px; /* Makes the button oval-shaped */
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Adds space between the icon and text */
+    transition: background-color 0.3s ease;
+}
+
+#add-child-btn i, #add-sibling-btn i {
+    color: rgb(108, 161, 179); /* Changes the icon color to light blue */
+    font-size: 18px;
+}
+
+.delete-btn{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+.delete-btn button{
+    color: #992c2c;
+    cursor: pointer;
+}

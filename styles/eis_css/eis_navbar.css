@@ -1,0 +1,88 @@
+@font-face {
+    font-family: Poppins;
+    src: url(../../assets/fonts/Poppins-Regular.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end; /* Position cards lower on the page */
+    background-color: #f4f4f4;
+    padding-bottom: 100px; /* Increased padding to lower the cards further */
+}
+
+/* eis-Navbar styles */
+.eis-navbar {
+    width: 100%;
+    background-color: #992c2c;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.eis-navbar-title {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 20px; /* Default font size */
+    margin-left: 20px;
+}
+
+.eis-navbar ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+}
+
+.eis-navbar li {
+    margin: 0 20px;
+}
+
+.eis-navbar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 18px; /* Default font size */
+}
+
+.eis-navbar a:hover {
+    color: #cccccc;
+}
+
+.eis-navbar input[type="text"] {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.eis-navbar-right {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+/* Media Queries for Responsive Font Sizes */
+
+/* Extra Small Devices (phones) */
+@media (max-width: 320px) {
+    .eis-navbar-title {
+        font-size: 1.5rem; /* Smaller font size for small phones */
+    }
+    .eis-navbar a {
+        font-size: 14px; /* Smaller font size for links */
+    }
+    
+    eis-navbar {
+        padding: 5px;
+    }
+}

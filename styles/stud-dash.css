@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; /* Centering elements vertically */
+    height: 100vh; /* Full height of the viewport */
+    background-color: #f9f9f9; /* Optional background color */
+    margin: 0; /* Remove default margin */
+}
+
+.container {
+    display: flex;
+    justify-content: space-around; /* Space out the two divs */
+    width: 80%; /* Adjust width as needed */
+}
+
+.welcome-message i {
+    margin-right: 10px;
+}
+
+.box {
+    background-color: #fff; /* Background color of the boxes */
+    border: 1px solid #ccc; /* Optional border */
+    padding: 20px; /* Padding inside the boxes */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional shadow */
+    width: 45%; /* Width of each box */
+    text-align: center; /* Center text inside the box */
+}
+
+.box h4 {
+    font-size: 19px;
+}
+
+.button {
+    padding: 10px 20px; /* Button padding */
+    background-color: #007bff; /* Button background color */
+    color: #fff; /* Button text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition */
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}

@@ -1,0 +1,105 @@
+let rowCount = 0; // Initialize row count globally
+
+document.addEventListener('DOMContentLoaded', function() {
+    const fileList = document.getElementById('fileList1');
+    // Initialize the file list as hidden with no margin
+    if (fileList) {
+        fileList.style.display = 'none';
+        fileList.style.marginTop = '0';
+    }
+});
+
+function validateFileUpload() {
+    var fileInput = $("#evidence1")[0];
+    if (!fileInput.files.length) {
+        return true; // No files selected, which is allowed
+    }
+
+    var file = fileInput.files[0];
+    var fileType = file.type;
+    var fileSize = file.size;
+
+    // Check file type (allow PDF and Excel)
+    var allowedTypes = [
+        "application/pdf",
+        "application/vnd.ms-excel",
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    ];
+    if (!allowedTypes.includes(fileType)) {
+        Swal.fire(
+            "Invalid File Type",
+            "Please upload a PDF or Excel file.",
+            "warning"
+        );
+        return false;
+    }
+
+    // Check file size (limit to 40MB)
+    if (fileSize > 40 * 1024 * 1024) {
+        Swal.fire(
+            "File Too Large",
+            "Please upload a file smaller than 40MB.",
+            "warning"
+        );
+        return false;
+    }
+
+    return true;
+}
+
+function confirmSubmission() {
+    Swal.fire({
+      title: "Are you sure?",
+      text: "Once submitted, you will not be able to change the data!",
+      icon: "warning",
+      showCancelButton: true,
+      confirmButtonColor: "#3e8e41",
+      cancelButtonColor: "#d33",
+      confirmButtonText: "Yes, submit it!",
+      cancelButtonText: "No, cancel!",
+      customClass: {
+        confirmButton: "my-custom-confirm",
+        cancelButton: "my-custom-cancel",
+      },
+    }).then((result) => {
+      if (result.isConfirmed) {
+        if (validateFileUpload()) {
+          submitForm();
+        }
+      }
+    });
+  }
+  
+function submitForm() {
+    const formData = new FormData(document.getElementById("fatAssessmentForm"));
+  
+    $.ajax({
+      type: "POST",
+      url: "../../../../../../process/save/sdg_5/save_5.7.1.php",
+      data: formData,
+      processData: false,
+      contentType: false,
+      dataType: "json",
+      success: function (response) {
+        if (response.success) {
+          Swal.fire("Success!", response.message, "success");
+          document.getElementById("fatAssessmentForm").reset();
+          document.getElementById("fileList1").innerHTML = "";
+          setTimeout(() => {
+            window.location.href = "../../../../../../pages/office/office-dashboard.php";
+          }, 1500);
+        } else {
+          Swal.fire("Error!", response.message, "error");
+        }
+      },
+      error: function (xhr, status, error) {
+        console.error("AJAX error:", status, error);
+        console.log("Response text:", xhr.responseText);
+        Swal.fire(
+          "Error!",
+          "There was an error submitting your data: " + error,
+          "error"
+        );
+      },
+    });
+}

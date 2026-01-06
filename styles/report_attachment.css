@@ -1,0 +1,103 @@
+@font-face {
+            font-family: Poppins;
+            src: url(../../assets/fonts/Poppins-Regular.ttf) format('truetype');
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 10px;
+            padding: 10px;
+            background-color: #f4f4f4;
+        }
+        fieldset {
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+            border: 1px solid #ddd;
+        }
+        h2 {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .ppa-list-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+        }
+        .ppa-list-table th, .ppa-list-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            width: 10%;
+            text-align: left;
+            font-size: 14px;
+            vertical-align: top;
+        }
+        .ppa-list-table th {
+            background-color: #800000;
+            color: #fff;
+        }
+        
+        .editable-field {
+            width: 100%;
+            padding: 8px;
+            border: none;
+            background-color: transparent;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #333;
+            min-height: 40px;
+            box-sizing: border-box;
+            text-align: justify;
+        }
+        .editable-field:focus {
+            background-color: #f0f8ff;
+            border: none;
+        }
+        
+        
+         .process-list-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+        }
+        .process-list-table th, .process-list-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+            font-size: 14px;
+            vertical-align: top; /* Align values to the top */
+        }
+        .process-list-table th {
+            background-color: #800000; /* Maroon color */
+            color: #fff;
+        }
+        .process-list-table td {
+            width: 10%; /* Ensures no column gets too wide */
+        }
+        
+         .project-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+        }
+        .project-table th, .project-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            width: 10%;
+            text-align: left;
+            font-size: 14px;
+            vertical-align: top;
+        }
+        .project-table th {
+            background-color: #800000;
+            color: #fff;
+        }
+        
+        
+        
+        
+        
+        

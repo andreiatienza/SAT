@@ -1,0 +1,10 @@
+[24-Jul-2025 14:58:28 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt object is already closed in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\save\sdg_8\save_8.3.2.php:112
+Stack trace:
+#0 C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\save\sdg_8\save_8.3.2.php(112): mysqli_stmt->close()
+#1 {main}
+  thrown in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\save\sdg_8\save_8.3.2.php on line 112
+[22-Aug-2025 21:20:35 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt object is already closed in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\save\sdg_8\save_8.3.2.php:112
+Stack trace:
+#0 C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\save\sdg_8\save_8.3.2.php(112): mysqli_stmt->close()
+#1 {main}
+  thrown in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\save\sdg_8\save_8.3.2.php on line 112

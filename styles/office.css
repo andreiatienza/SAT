@@ -1,0 +1,10 @@
+nav {
+  background-color: #992c2c;
+}
+
+.logo {
+  width: 150px;
+  /* adjust the width to your desired size */
+  height: auto;
+  /* maintain the aspect ratio */
+}

@@ -1,0 +1,9 @@
+[26-Aug-2025 21:48:53 Europe/Berlin] PHP Warning:  Undefined array key "year" in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\update\update_1.2.1.php on line 91
+[26-Aug-2025 21:48:53 Europe/Berlin] Error in transaction: Column 'created_year' cannot be null
+[26-Aug-2025 21:49:09 Europe/Berlin] PHP Warning:  Undefined array key "year" in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\update\update_1.2.1.php on line 91
+[26-Aug-2025 21:49:09 Europe/Berlin] Error in transaction: Column 'created_year' cannot be null
+[05-Sep-2025 20:19:09 Europe/Berlin] PHP Warning:  Undefined array key "year" in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\update\update_1.2.1.php on line 91
+[05-Sep-2025 20:19:09 Europe/Berlin] Error in transaction: Column 'created_year' cannot be null
+[05-Sep-2025 20:19:27 Europe/Berlin] PHP Warning:  Undefined array key "year" in C:\xampp\htdocs\Sustainability-Assessment-Tool-main\process\update\update_1.2.1.php on line 91
+[05-Sep-2025 20:19:27 Europe/Berlin] Error in transaction: Column 'created_year' cannot be null
+[21-Sep-2025 11:50:19 Europe/Berlin] Logging SDG activity - Campus: LOBO, User: sdo-lobo, User Type: SDO

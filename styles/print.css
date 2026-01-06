@@ -1,0 +1,316 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h5 {
+  background-color: red;
+  color: white;
+  padding: 0;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  table-layout: fixed;
+}
+
+table,
+th,
+td {
+  border: 1px solid black;
+}
+
+th,
+td {
+  padding: 8px;
+  text-align: left;
+}
+.green-text {
+  color: green; /* Change text color to green */
+  font-weight: bolder;
+}
+.green-background {
+  background-color: lightgreen; /* Change background color to light green */
+}
+
+/* SDG Text Colors */
+.sdg1-text {
+    color: #E5233D;
+    font-weight: bolder;
+}
+
+.sdg2-text {
+    color: #FFA000;
+    font-weight: bolder;
+}
+
+.sdg3-text {
+    color: #4CAF50;
+    font-weight: bolder;
+}
+
+.sdg4-text {
+    color: #F44336;
+    font-weight: bolder;
+}
+
+.sdg5-text {
+    color: #FF3A21;
+    font-weight: bolder;
+}
+
+.sdg6-text {
+    color: #03A9F4;
+    font-weight: bolder;
+}
+
+.sdg7-text {
+    color: #FFEB3B;
+    font-weight: bolder;
+}
+
+.sdg8-text {
+    color: #D81B60;
+    font-weight: bolder;
+}
+
+.sdg9-text {
+    color: #FF9800;
+    font-weight: bolder;
+}
+
+.sdg10-text {
+    color: #E91E63;
+    font-weight: bolder;
+}
+
+.sdg11-text {
+    color: #FFD700;
+    font-weight: bolder;
+}
+
+.sdg12-text {
+    color: #FDD835;
+    font-weight: bolder;
+}
+
+.sdg13-text {
+    color: #4CAF50;
+    font-weight: bolder;
+}
+
+.sdg14-text {
+    color: #03A9F4;
+    font-weight: bolder;
+}
+
+.sdg15-text {
+    color: #69F0AE;
+    font-weight: bolder;
+}
+
+.sdg16-text {
+    color: #126A9F;
+    font-weight: bolder;
+}
+
+.sdg17-text {
+    color: #2196F3;
+    font-weight: bolder;
+}
+
+/* Text Styles */
+.text {
+    text-align: justify;
+    font-style: italic;
+}
+
+.text p {
+    text-indent: 2em;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    table-layout: fixed;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+    word-wrap: break-word;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: left;
+}
+
+th:nth-child(1),
+td:nth-child(1) {
+    width: 5%;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+    width: 15%;
+}
+
+th:nth-child(4),
+td:nth-child(4) {
+    width: 8%;
+}
+
+/* Print Media Styles */
+@media print {
+    @page {
+        size: 8.5in 13in landscape;
+        margin: 10mm;
+    }
+
+    body {
+        visibility: visible;
+        font-size: 10pt;
+    }
+
+    #report-content {
+        visibility: visible;
+        page-break-inside: auto;
+    }
+
+    table {
+        page-break-inside: auto;
+    }
+
+    tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+    }
+
+    td,
+    th {
+        word-break: break-word;
+    }
+
+    thead {
+        display: table-header-group;
+    }
+
+    tfoot {
+        display: table-footer-group;
+    }
+
+    button {
+        display: none;
+    }
+}
+
+/* Custom style for print */
+@media print {
+  @page {
+    size: 13in 8.5in;
+    margin: 10mm;
+
+    @top-left-corner {
+      content: "Sustainability @ Lipa Campus (FY 2023)";
+      font-family: Arial, sans-serif;
+      font-size: 12pt;
+      color: #000;
+      text-align: left;
+      padding: 0;
+      margin: 0;
+      white-space: nowrap;
+    }
+  }
+
+  /* Ensure colors are maintained during printing */
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Set content to be visible for printing */
+  body * {
+    visibility: hidden;
+  }
+
+  body {
+    padding: 10px;
+  }
+
+  p,
+  table,
+  table * {
+    visibility: visible;
+    page-break-inside: auto;
+  }
+
+  /* The heading at the top of every printed page */
+  p.heading {
+    position: running(header);
+    font-size: 12pt;
+    font-weight: bold;
+  }
+
+  /* Ensure the table doesn't exceed printable width */
+  table {
+    width: 100%;
+    table-layout: auto;
+    font-size: 0.9em;
+    page-break-inside: auto;
+  }
+
+  /* Ensure table header repeats on every page */
+  thead {
+    display: table-header-group;
+  }
+
+  /* Ensure tbody rows break correctly */
+  tbody {
+    display: table-row-group;
+  }
+
+  tfoot {
+    display: table-row-group;
+  }
+
+  /* Ensure content fits and is properly aligned */
+  th,
+  td {
+    word-wrap: break-word;
+  }
+
+  /* Define header width */
+  th:nth-child(1) {
+    width: 5%;
+  }
+
+  th:nth-child(2) {
+    width: 20%;
+  }
+
+  th:nth-child(3) {
+    width: 70%;
+  }
+
+  th:nth-child(4) {
+    width: 5%;
+  }
+
+  /* Ensure page breaks occur in appropriate places */
+  tr {
+    page-break-inside:auto !important;
+  }
+
+  /* Visibility for strong and h5 tags */
+  strong,
+  h5 {
+    visibility: visible;
+  }
+}

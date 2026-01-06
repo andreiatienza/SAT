@@ -1,0 +1,368 @@
+:root {
+    --primary-color: #3498db;
+    --primary-hover: #2980b9;
+    --secondary-color: #2ecc71;
+    --secondary-hover: #27ae60;
+    --background-light: #f8fafc;
+    --text-primary: #2c3e50;
+    --text-secondary: #34495e;
+    --text-muted: #6b7280;
+    --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --card-hover-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    --border-radius: 12px;
+    --transition-speed: 0.3s;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background-light);
+    color: var(--text-primary);
+    margin: 0;
+    transition: background-color var(--transition-speed) ease;
+}
+
+body.dark-mode {
+    --background-light: #1a202c;
+    --text-primary: #f7fafc;
+    --text-secondary: #e2e8f0;
+    --text-muted: #a0aec0;
+    background-color: var(--background-light);
+    color: var(--text-primary);
+}
+
+.navbar {
+    background-color: #ffffff !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+    transition: background-color var(--transition-speed) ease;
+}
+
+body.dark-mode .navbar {
+    background-color: #2d3748 !important;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.75rem;
+    padding: 1.5rem;
+}
+
+.card {
+    position: relative;
+    transition: all var(--transition-speed) ease;
+    border: none;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    height: 100%;
+    background-color: #ffffff;
+}
+
+body.dark-mode .card {
+    background-color: #2d3748;
+    color: var(--text-primary);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--card-hover-shadow);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+    padding: 1rem;
+    background-color: #f8f9fa;
+}
+
+body.dark-mode .card-img-top {
+    background-color: #4a5568;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: var(--primary-color);
+}
+
+body.dark-mode .card-title {
+    color: #63b3ed;
+}
+
+.card-text {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+body.dark-mode .card-text {
+    color: var(--text-muted);
+}
+
+.note {
+    text-align: center;
+    color: var(--text-muted);
+    margin: 1.5rem 0;
+    font-style: italic;
+    padding: 1rem;
+    background-color: rgba(52, 152, 219, 0.05);
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+body.dark-mode .note {
+    background-color: rgba(66, 153, 225, 0.1);
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 60vh;
+    padding: 2rem;
+}
+
+.empty-state img {
+    max-width: 250px;
+    margin-bottom: 2rem;
+    opacity: 0.8;
+    transition: opacity var(--transition-speed) ease;
+}
+
+body.dark-mode .empty-state img {
+    filter: brightness(0.8);
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-update {
+    background-color: var(--primary-color);
+    width: 40%;
+    padding: 15px;
+    border-radius: 20px;
+    border: none;
+}
+
+.btn-primary {
+    background-color: maroon;
+    border: none;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #550000;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--secondary-hover);
+    border-color: var(--secondary-hover);
+}
+
+.btn-logout {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.btn-logout:hover {
+    transform: translateY(-2px);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Badge for indicators count */
+.indicator-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.85rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+/* Card footer with stats */
+.card-footer {
+    background-color: rgba(0, 0, 0, 0.03);
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Toast styling */
+.toast-container {
+    z-index: 1060;
+}
+
+/* Prevent clicking on the image */
+.card-img-link {
+    pointer-events: none; /* Disables click events */
+}
+
+/* Keep hover effect */
+.card-img-top {
+    transition: transform 0.3s ease-in-out;
+}
+
+.card-img-top:hover {
+    transform: scale(1.05); /* Adds slight zoom on hover */
+}
+
+
+/* Change navbar background to maroon */
+.navbar {
+    background-color: maroon !important;
+    height: 50px;
+}
+
+/* Optional: Change text color for better visibility */
+.navbar .navbar-brand,
+.navbar .header-actions .user-name,
+.navbar a {
+    color: white !important;
+}
+
+/* Optional: Change logout button border color */
+.btn-outline-danger {
+    border-color: white !important;
+    color: white !important;
+}
+
+/* Optional: Add hover effect */
+.btn-outline-danger:hover {
+    background-color: white !important;
+    color: maroon !important;
+}
+
+/* Define colors based on SDG IDs */
+.sdg-title[data-sdg-id="1"] { color: #E5243B; }  /* No Poverty (Red) */
+.sdg-title[data-sdg-id="2"] { color: #DDA63A; }  /* Zero Hunger (Yellow) */
+.sdg-title[data-sdg-id="3"] { color: #4C9F38; }  /* Good Health (Green) */
+.sdg-title[data-sdg-id="4"] { color: #C5192D; }  /* Quality Education (Dark Red) */
+.sdg-title[data-sdg-id="5"] { color: #FF3A21; }  /* Gender Equality (Orange) */
+.sdg-title[data-sdg-id="6"] { color: #26BDE2; }  /* Clean Water (Blue) */
+.sdg-title[data-sdg-id="7"] { color: #FCC30B; }  /* Affordable Energy (Yellow) */
+.sdg-title[data-sdg-id="8"] { color: #A21942; }  /* Decent Work (Burgundy) */
+.sdg-title[data-sdg-id="9"] { color: #FD6925; }  /* Industry & Innovation (Orange) */
+.sdg-title[data-sdg-id="10"] { color: #DD1367; } /* Reduced Inequality (Pink) */
+.sdg-title[data-sdg-id="11"] { color: #FD9D24; } /* Sustainable Cities (Orange) */
+.sdg-title[data-sdg-id="12"] { color: #BF8B2E; } /* Responsible Consumption (Brown) */
+.sdg-title[data-sdg-id="13"] { color: #3F7E44; } /* Climate Action (Dark Green) */
+.sdg-title[data-sdg-id="14"] { color: #0A97D9; } /* Life Below Water (Blue) */
+.sdg-title[data-sdg-id="15"] { color: #56C02B; } /* Life on Land (Green) */
+.sdg-title[data-sdg-id="16"] { color: #00689D; } /* Peace & Justice (Blue) */
+.sdg-title[data-sdg-id="17"] { color: #19486A; } /* Partnerships (Dark Blue) */
+
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+    animation: fadeIn 0.5s ease-out forwards;
+    animation-delay: calc(var(--animation-order) * 0.1s);
+    opacity: 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 767px) {
+    .card-container {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 1.25rem;
+        padding: 1rem;
+    }
+
+    .card-img-top {
+        height: 180px;
+    }
+
+    .filter-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-box {
+        max-width: 100%;
+    }
+
+    .check-indicator {
+        height: auto;
+        width: 40%;
+    }
+}
+
+@media (max-width: 575px) {
+    .card-container {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    .navbar-brand img {
+        height: 32px;
+    }
+
+    .check-indicator {
+        width: 50%;
+    }
+}
+
+@media (max-width: 375px) {
+    .check-indicator {
+        width: 60%;
+    }
+}

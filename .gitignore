@@ -1,0 +1,38 @@
+# IDE and Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Composer dependencies (vendor folder)
+vendor/
+
+# Uploaded files
+process/upload/
+upload/
+
+# Backup files
+*.bak
+*.backup
+
+# Log files
+*.log
+process/logs/
+
+# Environment and config files with sensitive data
+.env
+config.php
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+
+# Database dumps (optional - you may want to keep the SQL file)
+# *.sql
+

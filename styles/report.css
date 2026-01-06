@@ -1,0 +1,209 @@
+:root {
+  --sdg1: #e5243b;
+  --sdg2: #dda63a;
+  --sdg3: #4c9f38;
+  --sdg4: #c5192d;
+  --sdg5: #ff3a21;
+  --sdg6: #26bde2;
+  --sdg7: #fcc30b;
+  --sdg8: #a21942;
+  --sdg9: #fd6925;
+  --sdg10: #dd1367;
+  --sdg11: #fd9d24;
+  --sdg12: #bf8b2e;
+  --sdg13: #3f7e44;
+  --sdg14: #0a97d9;
+  --sdg15: #56c02b;
+  --sdg16: #00689d;
+  --sdg17: #19486a;
+}
+.sdg-number {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.view-report-btn {
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+body {
+  font-family: Poppins, Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.main-content {
+  padding: 20px;
+}
+
+/* Enhanced SDG Cards Grid */
+#sdg-report-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  perspective: 1000px; /* For 3D effect */
+}
+
+.sdg-card {
+  position: relative;
+  height: 250px;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  background-size: 85% auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  transform-style: preserve-3d;
+}
+
+.sdg-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.2)
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.sdg-card:hover {
+  transform: translateY(-10px) rotateX(5deg);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+}
+
+.sdg-card:hover::before {
+  opacity: 1;
+}
+
+.card-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 15px;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+  border-top: 3px solid var(--primary-maroon);
+}
+
+.sdg-card:hover .card-content {
+  transform: translateY(0);
+}
+
+.card-content p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--primary-maroon);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* SDG Number Badge */
+.sdg-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: var(--primary-maroon);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.sdg-card:hover .sdg-number {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* View Report Button */
+.view-report-btn {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%) translateY(50px);
+  background: var(--primary-maroon);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  opacity: 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.sdg-card:hover .view-report-btn {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.view-report-btn:hover {
+  background: var(--dark-maroon);
+  color: var(--accent-gold);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Loading Animation */
+.card-loading {
+  animation: cardLoading 0.8s ease-in-out;
+}
+
+@keyframes cardLoading {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  #sdg-report-container {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .sdg-card {
+    height: 220px;
+  }
+}
+
+@media (max-width: 576px) {
+  #sdg-report-container {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .sdg-card {
+    height: 200px;
+  }
+}
